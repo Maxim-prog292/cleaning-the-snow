@@ -1,0 +1,97 @@
+{
+  "source_collection": "RMI_Velvet_Interactive_Complete v02",
+  "app": "cleaning-the-snow-main",
+  "assets": [
+    {
+      "id": "A06",
+      "state": "base",
+      "file": "assets/velvet/models/common/A06_base.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A06/PNG/A06_base.png",
+      "source_sha256": "69fb9bed99a9dd490fd66dfd7d08cc6c08eeda62fa63d33a905c7b64dfc5902a",
+      "dimensions": [
+        1600,
+        1040
+      ],
+      "bytes": 142832,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "A06",
+      "state": "foreground",
+      "file": "assets/velvet/models/common/A06_foreground.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A06/PNG/A06_foreground.png",
+      "source_sha256": "379e85205b8a16493187e7f8d17b8e66038a1bb6132f6fc299680edff6a98d8b",
+      "dimensions": [
+        1600,
+        1040
+      ],
+      "bytes": 14090,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "A06",
+      "state": "snow",
+      "file": "assets/velvet/models/common/A06_snow.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A06/PNG/A06_snow.png",
+      "source_sha256": "e14eb4beca1d1470b28020885be8baed793e6fc0e918dff46914a71e88a5a1d0",
+      "dimensions": [
+        1600,
+        1040
+      ],
+      "bytes": 38670,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "A06",
+      "state": "assembled",
+      "file": "assets/velvet/models/common/A06_assembled.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A06/PNG/A06_assembled.png",
+      "source_sha256": "568580722ed3d623a528cfd17388cebb73126a7f57bf3b66efc84955e676b93b",
+      "dimensions": [
+        1600,
+        1040
+      ],
+      "bytes": 172306,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "N05",
+      "state": "windows_warm",
+      "file": "assets/velvet/models/common/N05_windows_warm.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N05/PNG/N05_windows_warm.png",
+      "source_sha256": "ca18145f4359169042e70334c61a667f732bf7074732dac1e6f6cbc0c3e986e1",
+      "dimensions": [
+        512,
+        501
+      ],
+      "bytes": 32052,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "N03",
+      "state": "normal",
+      "file": "assets/velvet/models/common/N03_normal.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N03/PNG/N03_normal.png",
+      "source_sha256": "92551e54e6b13f0fb9882e3fade1c4608139e8004f93b26ca49a25680c6b7857",
+      "dimensions": [
+        350,
+        512
+      ],
+      "bytes": 18532,
+      "crop": "none; full common canvas retained"
+    },
+    {
+      "id": "A02",
+      "state": "front",
+      "file": "assets/velvet/models/common/A02_front.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A02/PNG/A02_front.png",
+      "source_sha256": "3f7450105e6ce1b44b83a23253dc1db6b0ffc3a57f21aea303b4667b5aafbc32",
+      "dimensions": [
+        465,
+        512
+      ],
+      "bytes": 36446,
+      "crop": "none; full common canvas retained"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+const {test}=require('node:test'),assert=require('node:assert/strict');const {Coverage,interpolate}=require('../engine');
+test('a scratch clears its footprint once, repeated rubbing does not inflate progress',()=>{const c=new Coverage();c.dab(.5,.5,.1,.1);const count=c.count;assert.ok(count>0);c.dab(.5,.5,.1,.1);assert.equal(c.count,count);assert.ok(c.progress<.1);});
+test('fast swipes are interpolated without gaps',()=>{const points=interpolate({x:0,y:50},{x:500,y:50},5);assert.equal(points.length,100);assert.equal(points.at(-1).x,500);for(let i=1;i<points.length;i++)assert.ok(points[i].x-points[i-1].x<=5);});
+test('coverage remains bounded at window edges and outside the glass',()=>{const c=new Coverage();for(const x of [-2,0,1,3])c.dab(x,0,.08,.08);assert.ok(c.progress>0&&c.progress<1);c.dab(NaN,0,1,1);c.dab(0,0,-1,1);assert.ok(Number.isFinite(c.progress));});
+test('complete sweep reaches finish threshold; reset restores fog progress',()=>{const c=new Coverage();for(let y=0;y<=1.01;y+=.05)for(let x=0;x<=1.01;x+=.05)c.dab(x,y,.07,.07);assert.ok(c.progress>=.99);c.reset();assert.equal(c.progress,0);});
+test('normalized footprint supports both portrait and landscape proportions',()=>{const a=new Coverage(),b=new Coverage();a.dab(.5,.5,40/1000,40/600);b.dab(.5,.5,40/360,40/600);assert.ok(b.count>a.count);assert.ok(a.count>0);});

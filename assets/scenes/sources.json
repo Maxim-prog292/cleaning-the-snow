@@ -1,0 +1,138 @@
+{
+  "generation": "built-in image_gen",
+  "scene_count": 6,
+  "files": [
+    {
+      "file": "01_forest.webp",
+      "bytes": 385188,
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "5e08d92fd642675f62e2e0c1333503acae6ef11d403ec430479542b233d1dbfa",
+      "source_png": "output/Интерактивы_бархат_v05/Сцены_исходники/01_forest.png",
+      "source_sha256": "992a7dd4e33567bac13aaf1cfa3aa952b04b87f9502e5c99bcb13ed3ad13f5ff"
+    },
+    {
+      "file": "01_forest_thumb.webp",
+      "bytes": 18312,
+      "size": [
+        300,
+        200
+      ],
+      "sha256": "1896a503ce11c60ad148be498bd860962f1d8a15712afa43f5830fff7709d88b",
+      "source_png": "output/Интерактивы_бархат_v05/Сцены_исходники/01_forest.png",
+      "source_sha256": "992a7dd4e33567bac13aaf1cfa3aa952b04b87f9502e5c99bcb13ed3ad13f5ff"
+    },
+    {
+      "file": "02_cabin.webp",
+      "bytes": 336828,
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "b84ad4265995dd587ea957f5ff89478a54fe0a5a871733de4c15d5e01763b318",
+      "source_png": "output/Интерактивы_бархат_v05/Сцены_исходники/02_cabin.png",
+      "source_sha256": "a74c40b74c7432a974b94e41a50927b43f0268d5c4cb048497b5d208db28355c"
+    },
+    {
+      "file": "02_cabin_thumb.webp",
+      "bytes": 19208,
+      "size": [
+        300,
+        200
+      ],
+      "sha256": "120e08235bc9638f9bad320f79e395f3a0efdb2cc1485c5e46a389c3753a9abc",
+      "source_png": "output/Интерактивы_бархат_v05/Сцены_исходники/02_cabin.png",
+      "source_sha256": "a74c40b74c7432a974b94e41a50927b43f0268d5c4cb048497b5d208db28355c"
+    },
+    {
+      "file": "03_ice_rink.webp",
+      "bytes": 527324,
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "17e8328f9425593ee6c3b31b05c617520e392a9306b75f005f405da68f1d61eb",
+      "source_png": "output/Интерактивы_бархат_v05/Сцены_исходники/03_ice_rink.png",
+      "source_sha256": "e4b4b8bee907a866e9cef024e53288273ecb16c7dc0f2c2b637f19a3986327ee"
+    },
+    {
+      "file": "03_ice_rink_thumb.webp",
+      "bytes": 21402,
+      "size": [
+        300,
+        200
+      ],
+      "sha256": "d17542eb621ae08366613a67e395ee613dc14dbc07228001848e1967fff222f6",
+      "source_png": "output/Интерактивы_бархат_v05/Сцены_исходники/03_ice_rink.png",
+      "source_sha256": "e4b4b8bee907a866e9cef024e53288273ecb16c7dc0f2c2b637f19a3986327ee"
+    },
+    {
+      "file": "04_village.webp",
+      "bytes": 384384,
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "207d3f850881c261994db9f616d3d7d49072190432ca6c8e10086705ccf33a70",
+      "source_png": "output/Интерактивы_бархат_v05/Сцены_исходники/04_village.png",
+      "source_sha256": "f62be42e797860da133babe363c6af97ad6802f05ee8b1c3bac23650b0cc47d7"
+    },
+    {
+      "file": "04_village_thumb.webp",
+      "bytes": 20788,
+      "size": [
+        300,
+        200
+      ],
+      "sha256": "53195450b78d8098f1baf503d81348bc1a644790d5372a00a526e62e3a3a38b5",
+      "source_png": "output/Интерактивы_бархат_v05/Сцены_исходники/04_village.png",
+      "source_sha256": "f62be42e797860da133babe363c6af97ad6802f05ee8b1c3bac23650b0cc47d7"
+    },
+    {
+      "file": "05_winter_train.webp",
+      "bytes": 400556,
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "50b0b0018d29da971a47621af2cdf52426d445fb580641e2f85c54d92db28f8d",
+      "source_png": "output/Интерактивы_бархат_v05/Сцены_исходники/05_winter_train.png",
+      "source_sha256": "f4f25a21cc28e8a396e4cf816658d45c82a8e7e0acecd1c75334de01ece34752"
+    },
+    {
+      "file": "05_winter_train_thumb.webp",
+      "bytes": 21266,
+      "size": [
+        300,
+        200
+      ],
+      "sha256": "a3246a20cd5860c303329b5475d3504da1ab6bdcf343da1afcfc1fb846bfc919",
+      "source_png": "output/Интерактивы_бархат_v05/Сцены_исходники/05_winter_train.png",
+      "source_sha256": "f4f25a21cc28e8a396e4cf816658d45c82a8e7e0acecd1c75334de01ece34752"
+    },
+    {
+      "file": "06_new_year_room.webp",
+      "bytes": 496946,
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "fda5c9727a714eacdcdf6f3c5bccda75b515c053b04075c1a13659a437591a47",
+      "source_png": "output/Интерактивы_бархат_v05/Сцены_исходники/06_new_year_room.png",
+      "source_sha256": "cf30a5cebdc666e004d1f23324a8980e61153bcc06a850a9d84365eeb6045d6b"
+    },
+    {
+      "file": "06_new_year_room_thumb.webp",
+      "bytes": 21098,
+      "size": [
+        300,
+        200
+      ],
+      "sha256": "1fe0c8218f0916074d86149c94c6f943a9365d68e55cc6e0656465a5892c578f",
+      "source_png": "output/Интерактивы_бархат_v05/Сцены_исходники/06_new_year_room.png",
+      "source_sha256": "cf30a5cebdc666e004d1f23324a8980e61153bcc06a850a9d84365eeb6045d6b"
+    }
+  ]
+}

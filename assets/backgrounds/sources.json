@@ -1,0 +1,25 @@
+{
+  "generator": "built-in image_gen",
+  "background_id": "frost",
+  "name": "Почисти лес · Морозный сад",
+  "master": "Фоны_исходники/frost.png",
+  "source_size": [
+    1672,
+    941
+  ],
+  "source_sha256": "b0cd833ce3aa5d91c8e0335d5e5cc81c49bd4d7fc6d7cec43947d966aee51462",
+  "files": [
+    {
+      "file": "theme.webp",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 169826,
+      "sha256": "b0423196dbcdc731d4a945e7bb8d80a5e1379fc65c953345291d2d9812203188",
+      "source_sha256": "b0cd833ce3aa5d91c8e0335d5e5cc81c49bd4d7fc6d7cec43947d966aee51462",
+      "source_master": "Фоны_исходники/frost.png",
+      "prompt_ref": "Background_генерация.json#frost"
+    }
+  ]
+}
